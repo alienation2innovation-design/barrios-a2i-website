@@ -147,7 +147,7 @@ The failing assertion must name a missing user-visible homepage behavior, not a 
 - Test: `tests/aura-homepage.test.mjs`
 
 **Interfaces:**
-- Consumes: `C:\Users\alien\Downloads\generated-page.html` exported from approved Aura project `4ae020d2-eede-42b3-aa38-ec6ed5135454`
+- Consumes: a local approved Aura HTML export outside the repository
 - Produces: a self-contained root page whose only external runtime resources are approved Google font files
 
 - [ ] **Step 1: Add the local Tailwind entrypoint**
